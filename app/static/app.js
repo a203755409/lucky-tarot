@@ -46,11 +46,24 @@ function renderReading(data) {
     const cardEl = document.createElement("article");
     cardEl.className = `tarot-card${isReversed ? " reversed" : ""}`;
     cardEl.style.animationDelay = `${index * 0.14}s`;
+    const suitLabel = card.suit_zh ? `${card.suit_zh} · ` : "";
+    const hasImage = Boolean(card.image_url);
+    const artworkHtml = hasImage
+      ? `<div class="card-image-frame">
+           <img
+             class="card-image"
+             src="${escapeHtml(card.image_url)}"
+             alt="${escapeHtml(card.name_zh)} ${escapeHtml(card.name_en)}"
+             loading="lazy"
+           />
+         </div>`
+      : `<div class="card-symbol" aria-hidden="true">${escapeHtml(card.symbol)}</div>`;
+
     cardEl.innerHTML = `
       <span class="card-position">${escapeHtml(card.position)}</span>
       <div class="card-face">
-        <div class="card-numeral">${escapeHtml(card.numeral)}</div>
-        <div class="card-symbol" aria-hidden="true">${escapeHtml(card.symbol)}</div>
+        <div class="card-numeral">${escapeHtml(suitLabel)}${escapeHtml(card.numeral)}</div>
+        ${artworkHtml}
         <h3 class="card-name-zh">${escapeHtml(card.name_zh)}</h3>
         <p class="card-name-en">${escapeHtml(card.name_en)}</p>
         <span class="orientation-tag">${escapeHtml(card.orientation_zh)}</span>
@@ -58,6 +71,16 @@ function renderReading(data) {
       <p class="card-keywords">${escapeHtml(card.keywords.join("・"))}</p>
       <p class="card-meaning">${escapeHtml(card.meaning)}</p>
     `;
+
+    const imgEl = cardEl.querySelector(".card-image");
+    if (imgEl) {
+      imgEl.addEventListener("error", () => {
+        const frame = cardEl.querySelector(".card-image-frame");
+        if (frame) {
+          frame.outerHTML = `<div class="card-symbol" aria-hidden="true">${escapeHtml(card.symbol)}</div>`;
+        }
+      });
+    }
     cardsGrid.appendChild(cardEl);
   });
 

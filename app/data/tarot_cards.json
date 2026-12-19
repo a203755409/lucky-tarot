@@ -6,9 +6,17 @@
     "name_zh": "愚者",
     "name_en": "The Fool",
     "arcana": "major",
-    "keywords": ["新的開始", "冒險", "自由", "信任直覺"],
+    "keywords": [
+      "新的開始",
+      "冒險",
+      "自由",
+      "信任直覺"
+    ],
     "upright": "全新的旅程正等待著你，放下過度擔憂，帶著開放與好奇心跨出第一步，宇宙會接住你的勇氣。",
-    "reversed": "提醒你在行動前多留一份警覺，避免衝動行事或逃避責任，先釐清方向再出發。"
+    "reversed": "提醒你在行動前多留一份警覺，避免衝動行事或逃避責任，先釐清方向再出發。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m00.webp"
   },
   {
     "id": 1,
@@ -17,9 +25,17 @@
     "name_zh": "魔術師",
     "name_en": "The Magician",
     "arcana": "major",
-    "keywords": ["創造力", "行動力", "顯化", "資源整合"],
+    "keywords": [
+      "創造力",
+      "行動力",
+      "顯化",
+      "資源整合"
+    ],
     "upright": "你手中已經具備達成目標所需的資源與天賦，現在是把想法化為實際行動的最佳時刻。",
-    "reversed": "當心分心或過度包裝自己，資源可能被分散或未妥善運用，回歸真誠與專注。"
+    "reversed": "當心分心或過度包裝自己，資源可能被分散或未妥善運用，回歸真誠與專注。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m01.webp"
   },
   {
     "id": 2,
@@ -28,9 +44,17 @@
     "name_zh": "女祭司",
     "name_en": "The High Priestess",
     "arcana": "major",
-    "keywords": ["直覺", "靜謐", "內在智慧", "潛意識"],
+    "keywords": [
+      "直覺",
+      "靜謐",
+      "內在智慧",
+      "潛意識"
+    ],
     "upright": "暫時放慢外在追逐，答案早已藏在你的內心。傾聽直覺與夢境，靜待迷霧自然散開。",
-    "reversed": "可能過度壓抑真實感受，或被外界雜訊干擾而忽略內心警訊，給自己一點獨處空間。"
+    "reversed": "可能過度壓抑真實感受，或被外界雜訊干擾而忽略內心警訊，給自己一點獨處空間。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m02.webp"
   },
   {
     "id": 3,
@@ -39,9 +63,17 @@
     "name_zh": "皇后",
     "name_en": "The Empress",
     "arcana": "major",
-    "keywords": ["豐盛", "滋養", "創造", "溫柔"],
+    "keywords": [
+      "豐盛",
+      "滋養",
+      "創造",
+      "溫柔"
+    ],
     "upright": "象徵豐收、愛與溫柔的成長能量，適合照顧身心、培養感情或讓創意自然綻放。",
-    "reversed": "提醒你別忘了先照顧自己，避免過度付出、依賴他人，或對成果太過急躁。"
+    "reversed": "提醒你別忘了先照顧自己，避免過度付出、依賴他人，或對成果太過急躁。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m03.webp"
   },
   {
     "id": 4,
@@ -50,9 +82,17 @@
     "name_zh": "皇帝",
     "name_en": "The Emperor",
     "arcana": "major",
-    "keywords": ["秩序", "結構", "責任", "穩定"],
+    "keywords": [
+      "秩序",
+      "結構",
+      "責任",
+      "穩定"
+    ],
     "upright": "建立清楚的界線與計畫能帶來長久的安全感，現在需要你的果斷與穩健領導力。",
-    "reversed": "留意是否過於固執、控制慾太強，或反而缺乏紀律與原則，試著在彈性與秩序間取得平衡。"
+    "reversed": "留意是否過於固執、控制慾太強，或反而缺乏紀律與原則，試著在彈性與秩序間取得平衡。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m04.webp"
   },
   {
     "id": 5,
@@ -61,9 +101,17 @@
     "name_zh": "教皇",
     "name_en": "The Hierophant",
     "arcana": "major",
-    "keywords": ["指引", "學習", "傳統", "信念"],
+    "keywords": [
+      "指引",
+      "學習",
+      "傳統",
+      "信念"
+    ],
     "upright": "向值得信任的前輩、導師或成熟體系學習會帶來收穫，循序漸進也能累積深厚底氣。",
-    "reversed": "舊有規則或他人期待可能不再適合現在的你，勇敢思考什麼才是真正認同的價值。"
+    "reversed": "舊有規則或他人期待可能不再適合現在的你，勇敢思考什麼才是真正認同的價值。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m05.webp"
   },
   {
     "id": 6,
@@ -72,9 +120,17 @@
     "name_zh": "戀人",
     "name_en": "The Lovers",
     "arcana": "major",
-    "keywords": ["選擇", "連結", "和諧", "真心"],
+    "keywords": [
+      "選擇",
+      "連結",
+      "和諧",
+      "真心"
+    ],
     "upright": "代表真誠的情感交流與關鍵的人生抉擇，忠於自己內心的價值，就能做出無悔的決定。",
-    "reversed": "關係或選擇中可能存在拉扯與不一致，先誠實面對內心需求，避免勉強迎合。"
+    "reversed": "關係或選擇中可能存在拉扯與不一致，先誠實面對內心需求，避免勉強迎合。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m06.webp"
   },
   {
     "id": 7,
@@ -83,9 +139,17 @@
     "name_zh": "戰車",
     "name_en": "The Chariot",
     "arcana": "major",
-    "keywords": ["意志", "前進", "突破", "自律"],
+    "keywords": [
+      "意志",
+      "前進",
+      "突破",
+      "自律"
+    ],
     "upright": "堅定的目標與意志力將帶你克服眼前阻力，只要穩穩握住方向盤，勝利就在前方。",
-    "reversed": "可能感到方向迷失、情緒拉扯或急於求成，先停下來整合內在力量再加速。"
+    "reversed": "可能感到方向迷失、情緒拉扯或急於求成，先停下來整合內在力量再加速。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m07.webp"
   },
   {
     "id": 8,
@@ -94,9 +158,17 @@
     "name_zh": "力量",
     "name_en": "Strength",
     "arcana": "major",
-    "keywords": ["勇氣", "溫柔堅定", "耐心", "自制"],
+    "keywords": [
+      "勇氣",
+      "溫柔堅定",
+      "耐心",
+      "自制"
+    ],
     "upright": "真正的力量來自溫柔與穩定，而非硬碰硬。用同理心與耐心面對挑戰，事情會迎刃而解。",
-    "reversed": "最近可能容易自我懷疑或壓抑情緒，記得接納脆弱，給自己一點鼓勵與緩衝。"
+    "reversed": "最近可能容易自我懷疑或壓抑情緒，記得接納脆弱，給自己一點鼓勵與緩衝。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m08.webp"
   },
   {
     "id": 9,
@@ -105,9 +177,17 @@
     "name_zh": "隱者",
     "name_en": "The Hermit",
     "arcana": "major",
-    "keywords": ["沉澱", "探索", "獨處", "明燈"],
+    "keywords": [
+      "沉澱",
+      "探索",
+      "獨處",
+      "明燈"
+    ],
     "upright": "這是一段適合向內探索與整理思緒的時期，安靜下來點亮內在的燈，你會看清下一步。",
-    "reversed": "過度封閉或孤立自己可能讓視野變窄，試著向信任的人傾訴或走出舒適圈。"
+    "reversed": "過度封閉或孤立自己可能讓視野變窄，試著向信任的人傾訴或走出舒適圈。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m09.webp"
   },
   {
     "id": 10,
@@ -116,9 +196,17 @@
     "name_zh": "命運之輪",
     "name_en": "Wheel of Fortune",
     "arcana": "major",
-    "keywords": ["轉機", "循環", "時機", "變化"],
+    "keywords": [
+      "轉機",
+      "循環",
+      "時機",
+      "變化"
+    ],
     "upright": "幸運的齒輪正在轉動，意想不到的轉機與契機將至，順勢而為並保持開放的心態。",
-    "reversed": "短期內或許感到反覆與卡頓，但低潮也是循環的一部分，耐心調整腳步等待風向轉變。"
+    "reversed": "短期內或許感到反覆與卡頓，但低潮也是循環的一部分，耐心調整腳步等待風向轉變。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m10.webp"
   },
   {
     "id": 11,
@@ -127,9 +215,17 @@
     "name_zh": "正義",
     "name_en": "Justice",
     "arcana": "major",
-    "keywords": ["平衡", "公平", "因果", "誠實"],
+    "keywords": [
+      "平衡",
+      "公平",
+      "因果",
+      "誠實"
+    ],
     "upright": "真相與平衡將被看見，你過去的誠實付出會得到相應回報，現在適合理性權衡。",
-    "reversed": "留意是否存在偏見、逃避責任或失衡的狀態，誠實檢視每個細節與後果。"
+    "reversed": "留意是否存在偏見、逃避責任或失衡的狀態，誠實檢視每個細節與後果。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m11.webp"
   },
   {
     "id": 12,
@@ -138,9 +234,17 @@
     "name_zh": "倒吊人",
     "name_en": "The Hanged Man",
     "arcana": "major",
-    "keywords": ["換位思考", "等待", "放下", "悟性"],
+    "keywords": [
+      "換位思考",
+      "等待",
+      "放下",
+      "悟性"
+    ],
     "upright": "暫時停滯並非壞事，換個角度看待現況，你會發現原本忽略的答案與新可能。",
-    "reversed": "你可能在無謂的等待中耗損能量，或抗拒必要的改變，是時候放下執念往前走。"
+    "reversed": "你可能在無謂的等待中耗損能量，或抗拒必要的改變，是時候放下執念往前走。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m12.webp"
   },
   {
     "id": 13,
@@ -149,9 +253,17 @@
     "name_zh": "死神",
     "name_en": "Death",
     "arcana": "major",
-    "keywords": ["蛻變", "結束與重生", "放下舊物", "新章"],
+    "keywords": [
+      "蛻變",
+      "結束與重生",
+      "放下舊物",
+      "新章"
+    ],
     "upright": "舊階段即將畫下句點，為全新的篇章騰出空間。擁抱必要的告別，真正的重生正要開始。",
-    "reversed": "你或許正抗拒某件早就該放下的事，越早接受轉變，越能減輕內心的拉扯。"
+    "reversed": "你或許正抗拒某件早就該放下的事，越早接受轉變，越能減輕內心的拉扯。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m13.webp"
   },
   {
     "id": 14,
@@ -160,9 +272,17 @@
     "name_zh": "節制",
     "name_en": "Temperance",
     "arcana": "major",
-    "keywords": ["調和", "平衡", "耐心", "療癒"],
+    "keywords": [
+      "調和",
+      "平衡",
+      "耐心",
+      "療癒"
+    ],
     "upright": "溫和的調整與融合帶來和諧，保持穩定的節奏，讓不同面向的需求慢慢找到最佳比例。",
-    "reversed": "生活或情緒可能略顯失衡、急躁或走極端，先收回過度消耗的能量，找回呼吸感。"
+    "reversed": "生活或情緒可能略顯失衡、急躁或走極端，先收回過度消耗的能量，找回呼吸感。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m14.webp"
   },
   {
     "id": 15,
@@ -171,9 +291,17 @@
     "name_zh": "惡魔",
     "name_en": "The Devil",
     "arcana": "major",
-    "keywords": ["執念", "誘惑", "束縛", "覺察"],
+    "keywords": [
+      "執念",
+      "誘惑",
+      "束縛",
+      "覺察"
+    ],
     "upright": "提醒你看清自己是否被某種習慣、恐懼或關係綁住。一旦看見枷鎖，你其實有能力解開它。",
-    "reversed": "好消息！你正在掙脫長期的束縛與負面模式，勇敢邁向更自由、清醒的狀態。"
+    "reversed": "好消息！你正在掙脫長期的束縛與負面模式，勇敢邁向更自由、清醒的狀態。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m15.webp"
   },
   {
     "id": 16,
@@ -182,9 +310,17 @@
     "name_zh": "高塔",
     "name_en": "The Tower",
     "arcana": "major",
-    "keywords": ["劇變", "覺醒", "重建", "突破"],
+    "keywords": [
+      "劇變",
+      "覺醒",
+      "重建",
+      "突破"
+    ],
     "upright": "突如其來的變化可能震撼原有的安排，但它打破的是不再穩固的假象，為真實的重建鋪路。",
-    "reversed": "你或許在延遲一場無法避免的調整，主動清理問題根源，會比被動承受更平穩。"
+    "reversed": "你或許在延遲一場無法避免的調整，主動清理問題根源，會比被動承受更平穩。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m16.webp"
   },
   {
     "id": 17,
@@ -193,9 +329,17 @@
     "name_zh": "星星",
     "name_en": "The Star",
     "arcana": "major",
-    "keywords": ["希望", "靈感", "療癒", "信心"],
+    "keywords": [
+      "希望",
+      "靈感",
+      "療癒",
+      "信心"
+    ],
     "upright": "風雨過後，清澈的星光正為你指引方向。保持希望與信任，身心正一步步被溫柔修復。",
-    "reversed": "暫時的疲憊或挫折讓你看不見亮光，但星星仍在那裡，先好好休息再重新聚焦願景。"
+    "reversed": "暫時的疲憊或挫折讓你看不見亮光，但星星仍在那裡，先好好休息再重新聚焦願景。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m17.webp"
   },
   {
     "id": 18,
@@ -204,9 +348,17 @@
     "name_zh": "月亮",
     "name_en": "The Moon",
     "arcana": "major",
-    "keywords": ["未知", "夢境", "情緒", "迷霧"],
+    "keywords": [
+      "未知",
+      "夢境",
+      "情緒",
+      "迷霧"
+    ],
     "upright": "眼前仍有看不清楚的部分，不要急著在情緒波動時下定論，溫柔觀察並相信時間會帶來清晰。",
-    "reversed": "迷霧正在慢慢散去，內心的不安與誤解將獲得釐清，準備迎回踏實與安全感。"
+    "reversed": "迷霧正在慢慢散去，內心的不安與誤解將獲得釐清，準備迎回踏實與安全感。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m18.webp"
   },
   {
     "id": 19,
@@ -215,9 +367,17 @@
     "name_zh": "太陽",
     "name_en": "The Sun",
     "arcana": "major",
-    "keywords": ["喜悅", "成功", "活力", "明朗"],
+    "keywords": [
+      "喜悅",
+      "成功",
+      "活力",
+      "明朗"
+    ],
     "upright": "充滿陽光與祝福的一張牌！清晰的答案、温暖的支持與亮眼的成果都在向你走來。",
-    "reversed": "光明並未消失，只是暫時被烏雲遮住或你對自己太過嚴苛，試著重新看見已有的美好。"
+    "reversed": "光明並未消失，只是暫時被烏雲遮住或你對自己太過嚴苛，試著重新看見已有的美好。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m19.webp"
   },
   {
     "id": 20,
@@ -226,9 +386,17 @@
     "name_zh": "審判",
     "name_en": "Judgement",
     "arcana": "major",
-    "keywords": ["覺醒", "召喚", "總結", "寬恕"],
+    "keywords": [
+      "覺醒",
+      "召喚",
+      "總結",
+      "寬恕"
+    ],
     "upright": "你正站在自我蛻變與回應內心召喚的時刻，放下對過去的批判，迎接更成熟清晰的自己。",
-    "reversed": "過度自我懷疑或停留在過去的悔恨裡會拖慢腳步，原諒自己並做出新的選擇。"
+    "reversed": "過度自我懷疑或停留在過去的悔恨裡會拖慢腳步，原諒自己並做出新的選擇。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m20.webp"
   },
   {
     "id": 21,
@@ -237,8 +405,1136 @@
     "name_zh": "世界",
     "name_en": "The World",
     "arcana": "major",
-    "keywords": ["圓滿", "完成", "整合", "里程碑"],
+    "keywords": [
+      "圓滿",
+      "完成",
+      "整合",
+      "里程碑"
+    ],
     "upright": "一段重要的旅程即將圓滿收穫，你所付出的努力已結出果實，值得好好慶祝並迎接新循環。",
-    "reversed": "距離圓滿只差最後一哩路，檢查是否有未完成的小細節，給自己一點收尾的耐心。"
+    "reversed": "距離圓滿只差最後一哩路，檢查是否有未完成的小細節，給自己一點收尾的耐心。",
+    "suit": "major",
+    "suit_zh": "大阿爾克那",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m21.webp"
+  },
+  {
+    "id": 22,
+    "numeral": "1",
+    "symbol": "🔥",
+    "name_zh": "權杖王牌",
+    "name_en": "Ace of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "靈感",
+      "新行動",
+      "熱情",
+      "突破"
+    ],
+    "upright": "一股嶄新的創造力與行動契機正在點燃，抓住靈感並勇敢展開第一筆。",
+    "reversed": "靈感可能暫時受阻或缺乏推進力，先整理優先順序再重新點火。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w01.webp"
+  },
+  {
+    "id": 23,
+    "numeral": "2",
+    "symbol": "🔥",
+    "name_zh": "權杖二",
+    "name_en": "Two of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "規劃",
+      "視野",
+      "選擇",
+      "展望"
+    ],
+    "upright": "站在高處規劃下一步，你已具備初步基礎，現在適合放眼更遠的可能。",
+    "reversed": "過度猶豫或害怕踏出舒適圈可能讓你錯失良機，先決定小目標。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w02.webp"
+  },
+  {
+    "id": 24,
+    "numeral": "3",
+    "symbol": "🔥",
+    "name_zh": "權杖三",
+    "name_en": "Three of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "擴展",
+      "遠航",
+      "期待",
+      "合作"
+    ],
+    "upright": "先前的準備正逐步展開，好消息與新機會正在靠近，適合擴大格局。",
+    "reversed": "計畫進度可能稍有延遲或期待落空，重新檢視細節並調整節奏。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w03.webp"
+  },
+  {
+    "id": 25,
+    "numeral": "4",
+    "symbol": "🔥",
+    "name_zh": "權杖四",
+    "name_en": "Four of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "穩定",
+      "慶祝",
+      "歸屬",
+      "里程碑"
+    ],
+    "upright": "一段階段性成果值得慶祝，象徵和諧、安全感與令人安心的基礎。",
+    "reversed": "內部溝通或生活節奏可能略顯不穩，多留一點空間照顧彼此感受。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w04.webp"
+  },
+  {
+    "id": 26,
+    "numeral": "5",
+    "symbol": "🔥",
+    "name_zh": "權杖五",
+    "name_en": "Five of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "競爭",
+      "摩擦",
+      "磨合",
+      "活力"
+    ],
+    "upright": "不同意見正在碰撞，雖然略顯混亂，卻也能激發新點子與真正的成長。",
+    "reversed": "提醒你避開無謂爭執，或檢查自己是否在壓抑衝突而讓問題拖延。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w05.webp"
+  },
+  {
+    "id": 27,
+    "numeral": "6",
+    "symbol": "🔥",
+    "name_zh": "權杖六",
+    "name_en": "Six of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "勝利",
+      "肯定",
+      "自信",
+      "進展"
+    ],
+    "upright": "努力終於被看見並獲得喝采，帶著自信享受此刻的肯定與成就感。",
+    "reversed": "留意是否太在意他人掌聲，或信心暫時受挫；肯定自己的每一步。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w06.webp"
+  },
+  {
+    "id": 28,
+    "numeral": "7",
+    "symbol": "🔥",
+    "name_zh": "權杖七",
+    "name_en": "Seven of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "堅守",
+      "立場",
+      "勇氣",
+      "防衛"
+    ],
+    "upright": "面對來自四面的壓力或質疑，堅定守護你的核心原則就能穩住陣腳。",
+    "reversed": "感到疲憊不堪或過度防備，試著放下非必要的對抗、尋求支援。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w07.webp"
+  },
+  {
+    "id": 29,
+    "numeral": "8",
+    "symbol": "🔥",
+    "name_zh": "權杖八",
+    "name_en": "Eight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "加速",
+      "消息",
+      "行動",
+      "順流"
+    ],
+    "upright": "事情正以驚人的速度推進，好消息或關鍵進展很快就會來到你面前。",
+    "reversed": "步調過快容易出錯或計畫突然延遲，先確認細節並放慢呼吸。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w08.webp"
+  },
+  {
+    "id": 30,
+    "numeral": "9",
+    "symbol": "🔥",
+    "name_zh": "權杖九",
+    "name_en": "Nine of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "韌性",
+      "堅持",
+      "戒備",
+      "最後一哩"
+    ],
+    "upright": "雖然已經歷不少考驗，但你的韌性足以撐過最後一段路，記得適時休息。",
+    "reversed": "過度防備與硬撐正在消耗你，放下不必要的重擔，允許自己喘口氣。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w09.webp"
+  },
+  {
+    "id": 31,
+    "numeral": "10",
+    "symbol": "🔥",
+    "name_zh": "權杖十",
+    "name_en": "Ten of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "重擔",
+      "責任",
+      "壓力",
+      "收尾"
+    ],
+    "upright": "你扛下了過多責任與任務，雖然快完成，但更需要學會分配與放手。",
+    "reversed": "開始意識到有些負擔並不屬於你，勇敢卸下超負荷的責任會更輕鬆。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w10.webp"
+  },
+  {
+    "id": 32,
+    "numeral": "11",
+    "symbol": "🔥",
+    "name_zh": "權杖侍者",
+    "name_en": "Page of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "好奇",
+      "探索",
+      "新消息",
+      "熱情"
+    ],
+    "upright": "帶著新手的熱忱去探索新領域，很快可能會收到啟發人心的新消息。",
+    "reversed": "想法很多卻容易三分鐘熱度，挑一件最在乎的事情先做到底。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w11.webp"
+  },
+  {
+    "id": 33,
+    "numeral": "12",
+    "symbol": "🔥",
+    "name_zh": "權杖騎士",
+    "name_en": "Knight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "衝勁",
+      "冒險",
+      "行動派",
+      "熱血"
+    ],
+    "upright": "充滿能量與冒險精神的推進時刻，大膽追逐目標並保持彈性應變。",
+    "reversed": "當心衝動行事、缺乏耐性或半途而廢，讓熱情搭配清晰的計畫。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w12.webp"
+  },
+  {
+    "id": 34,
+    "numeral": "13",
+    "symbol": "🔥",
+    "name_zh": "權杖皇后",
+    "name_en": "Queen of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "魅力",
+      "自信",
+      "獨立",
+      "創造力"
+    ],
+    "upright": "散發溫暖而耀眼的自信，用熱情與真誠帶動周遭人與自己的目標。",
+    "reversed": "留意是否因急躁或過度自我要求而失去光彩，找回自在與平衡。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w13.webp"
+  },
+  {
+    "id": 35,
+    "numeral": "14",
+    "symbol": "🔥",
+    "name_zh": "權杖國王",
+    "name_en": "King of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "suit_zh": "權杖",
+    "element": "火",
+    "keywords": [
+      "領導",
+      "遠見",
+      "果斷",
+      "掌控"
+    ],
+    "upright": "具備清晰的願景與強大的執行力，現在適合由你站出來主導局勢。",
+    "reversed": "小心過於強勢或急於主導，多傾聽他人觀點會讓領導更有力量。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w14.webp"
+  },
+  {
+    "id": 36,
+    "numeral": "1",
+    "symbol": "💧",
+    "name_zh": "聖杯王牌",
+    "name_en": "Ace of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "新情感",
+      "滋養",
+      "敞開",
+      "靈性"
+    ],
+    "upright": "象徵愛、療癒與溫柔的新開始，敞開心扉就能迎接豐沛的情感能量。",
+    "reversed": "情緒可能有些堵塞或感到空虛，先溫柔地照顧並傾聽自己的心。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c01.webp"
+  },
+  {
+    "id": 37,
+    "numeral": "2",
+    "symbol": "💧",
+    "name_zh": "聖杯二",
+    "name_en": "Two of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "連結",
+      "默契",
+      "平等",
+      "合作"
+    ],
+    "upright": "真誠的雙向交流與相互欣賞，無論感情或合作都迎來美好的平衡。",
+    "reversed": "溝通可能出現誤解或付出失衡，坦白說出感受有助於修復連結。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c02.webp"
+  },
+  {
+    "id": 38,
+    "numeral": "3",
+    "symbol": "💧",
+    "name_zh": "聖杯三",
+    "name_en": "Three of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "歡聚",
+      "友誼",
+      "慶祝",
+      "支持"
+    ],
+    "upright": "充滿笑聲與祝福的相聚時刻，善用身邊的支持網絡一起分享喜悅。",
+    "reversed": "當心社交過度消耗、流言誤會或感到被排除，把時間留給真正懂你的人。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c03.webp"
+  },
+  {
+    "id": 39,
+    "numeral": "4",
+    "symbol": "💧",
+    "name_zh": "聖杯四",
+    "name_en": "Four of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "倦怠",
+      "沉思",
+      "忽略",
+      "停滯"
+    ],
+    "upright": "心情略顯提不起勁，別只盯著眼前的空白，旁邊其實有新的機會等著你。",
+    "reversed": "準備走出低潮與麻木感，重新看見生活中的小驚喜並主動迎向新可能。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c04.webp"
+  },
+  {
+    "id": 40,
+    "numeral": "5",
+    "symbol": "💧",
+    "name_zh": "聖杯五",
+    "name_en": "Five of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "失落",
+      "遺憾",
+      "哀傷",
+      "轉機"
+    ],
+    "upright": "允許自己為失去的事物難過，但別忘了身後仍有值得珍惜與修復的部分。",
+    "reversed": "正在走出失落與自責，準備好翻過這一頁、重新擁抱未來。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c05.webp"
+  },
+  {
+    "id": 41,
+    "numeral": "6",
+    "symbol": "💧",
+    "name_zh": "聖杯六",
+    "name_en": "Six of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "回憶",
+      "純真",
+      "重逢",
+      "溫暖"
+    ],
+    "upright": "熟悉的美好記憶或舊日緣分帶來慰藉，保持單純與善意會很加分。",
+    "reversed": "過度留戀過去可能讓你停滯不前，把感謝留在心裡，目光望向現在。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c06.webp"
+  },
+  {
+    "id": 42,
+    "numeral": "7",
+    "symbol": "💧",
+    "name_zh": "聖杯七",
+    "name_en": "Seven of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "幻想",
+      "選擇",
+      "誘惑",
+      "迷惘"
+    ],
+    "upright": "眼前有許多看似誘人的選項，先釐清哪些是真實可行、哪些只是美夢。",
+    "reversed": "逐漸看清現實與優先順序，不再被過多選項分散注意力，準備聚焦。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c07.webp"
+  },
+  {
+    "id": 43,
+    "numeral": "8",
+    "symbol": "💧",
+    "name_zh": "聖杯八",
+    "name_en": "Eight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "離開",
+      "追尋",
+      "放下",
+      "成長"
+    ],
+    "upright": "即使既有環境並不算差，但內心已渴望更有意義的旅程，勇敢邁步離開。",
+    "reversed": "可能在留與走之間反覆猶豫，問問自己到底在害怕失去什麼。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c08.webp"
+  },
+  {
+    "id": 44,
+    "numeral": "9",
+    "symbol": "💧",
+    "name_zh": "聖杯九",
+    "name_en": "Nine of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "滿足",
+      "願望",
+      "豐盛",
+      "喜悅"
+    ],
+    "upright": "如同許願牌般帶來心滿意足的能量，珍惜並享受你努力換來的成果。",
+    "reversed": "外在看似擁有不少，內心卻仍感空缺，回到真正讓你有幸福感的事。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c09.webp"
+  },
+  {
+    "id": 45,
+    "numeral": "10",
+    "symbol": "💧",
+    "name_zh": "聖杯十",
+    "name_en": "Ten of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "幸福",
+      "圓滿",
+      "歸屬",
+      "和諧"
+    ],
+    "upright": "象徵情感與關係上的圓滿和諧，與重要的人共享踏實而長久的幸福。",
+    "reversed": "理想與現實間有些落差，需要透過真誠溝通與調整期待來找回和諧。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c10.webp"
+  },
+  {
+    "id": 46,
+    "numeral": "11",
+    "symbol": "💧",
+    "name_zh": "聖杯侍者",
+    "name_en": "Page of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "溫柔",
+      "創意",
+      "直覺",
+      "邀約"
+    ],
+    "upright": "帶著純真敏感的心迎接新靈感或情感訊息，順著你的直覺去體驗。",
+    "reversed": "情緒容易起伏不定或過度敏感，記得先穩定自己再回應外界。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c11.webp"
+  },
+  {
+    "id": 47,
+    "numeral": "12",
+    "symbol": "💧",
+    "name_zh": "聖杯騎士",
+    "name_en": "Knight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "浪漫",
+      "真誠",
+      "邀約",
+      "理想"
+    ],
+    "upright": "懷抱浪漫與善意的行動正朝你靠近，適合表達真實心意與追求理想。",
+    "reversed": "留意過度理想化、逃避現實或情緒化的承諾，多看實際行動。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c12.webp"
+  },
+  {
+    "id": 48,
+    "numeral": "13",
+    "symbol": "💧",
+    "name_zh": "聖杯皇后",
+    "name_en": "Queen of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "同理",
+      "溫柔",
+      "直覺",
+      "療癒"
+    ],
+    "upright": "你擁有深厚的同理心與安定他人的力量，溫柔傾聽就是最好的解答。",
+    "reversed": "照顧別人之餘別忘了設下情緒界線，先把自己充滿電再陪伴他人。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c13.webp"
+  },
+  {
+    "id": 49,
+    "numeral": "14",
+    "symbol": "💧",
+    "name_zh": "聖杯國王",
+    "name_en": "King of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "suit_zh": "聖杯",
+    "element": "水",
+    "keywords": [
+      "成熟",
+      "穩定",
+      "慈悲",
+      "包容"
+    ],
+    "upright": "在理性與感性之間取得成熟平衡，用冷靜與寬容引導眼前的情境。",
+    "reversed": "留意是否壓抑情緒、冷漠疏離或被暗湧影響，試著適度敞開感受。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c14.webp"
+  },
+  {
+    "id": 50,
+    "numeral": "1",
+    "symbol": "⚔",
+    "name_zh": "寶劍王牌",
+    "name_en": "Ace of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "清晰",
+      "真相",
+      "突破",
+      "決斷"
+    ],
+    "upright": "一道劃破迷霧的清醒洞察！現在非常適合看清真相並做出明確決定。",
+    "reversed": "思緒略顯混亂或溝通受阻，先釐清事實再急著下結論。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s01.webp"
+  },
+  {
+    "id": 51,
+    "numeral": "2",
+    "symbol": "⚔",
+    "name_zh": "寶劍二",
+    "name_en": "Two of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "僵局",
+      "權衡",
+      "逃避",
+      "平衡"
+    ],
+    "upright": "你暫時閉上眼睛維持表面平靜，但終究需要摘下眼罩、誠實面對選擇。",
+    "reversed": "資訊混亂讓人難以決定，但繼續拖延只會加重內耗，先踏出一步。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s02.webp"
+  },
+  {
+    "id": 52,
+    "numeral": "3",
+    "symbol": "⚔",
+    "name_zh": "寶劍三",
+    "name_en": "Three of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "心痛",
+      "真相",
+      "釋放",
+      "療癒"
+    ],
+    "upright": "難免經歷一句刺耳的真相或失落，但哭過之後正是開始修復與清醒的契機。",
+    "reversed": "最刺痛的時刻正慢慢過去，給自己時間放下怨懟與自我責備。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s03.webp"
+  },
+  {
+    "id": 53,
+    "numeral": "4",
+    "symbol": "⚔",
+    "name_zh": "寶劍四",
+    "name_en": "Four of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "休息",
+      "修復",
+      "靜心",
+      "暫停"
+    ],
+    "upright": "身心都需要一場徹底的充電，暫停思慮與奔波，安靜休息是最聰明的選擇。",
+    "reversed": "已經休息得差不多，可以慢慢恢復節奏，別讓過度緊繃再度找上門。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s04.webp"
+  },
+  {
+    "id": 54,
+    "numeral": "5",
+    "symbol": "⚔",
+    "name_zh": "寶劍五",
+    "name_en": "Five of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "衝突",
+      "輸贏",
+      "代價",
+      "反省"
+    ],
+    "upright": "一場僵持不下的爭執未必有真正的贏家，思考自己想守護的是對錯還是和平。",
+    "reversed": "是時候放下面子與怨氣，尋求務實的和解或乾脆翻篇。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s05.webp"
+  },
+  {
+    "id": 55,
+    "numeral": "6",
+    "symbol": "⚔",
+    "name_zh": "寶劍六",
+    "name_en": "Six of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "過渡",
+      "離開",
+      "平靜",
+      "療癒"
+    ],
+    "upright": "雖然仍帶著一點回望，但你正穩定地駛離風浪，朝向更平靜的水域前進。",
+    "reversed": "似乎還卡在舊問題的漩渦裡，允許自己放下過去、接受協助再出發。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s06.webp"
+  },
+  {
+    "id": 56,
+    "numeral": "7",
+    "symbol": "⚔",
+    "name_zh": "寶劍七",
+    "name_en": "Seven of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "策略",
+      "謹慎",
+      "迴避",
+      "智慧"
+    ],
+    "upright": "需要靈活的策略與敏銳觀察，但也記得檢視自己是否在逃避正面溝通。",
+    "reversed": "事情的真相可能浮上檯面，誠實面對並修正作法反而能卸下心理壓力。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s07.webp"
+  },
+  {
+    "id": 57,
+    "numeral": "8",
+    "symbol": "⚔",
+    "name_zh": "寶劍八",
+    "name_en": "Eight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "受困",
+      "限制",
+      "自我設限",
+      "轉念"
+    ],
+    "upright": "讓你感到動彈不得的，往往是腦中過多的假設與恐懼；換個角度就能解開束縛。",
+    "reversed": "你正在意識到自己其實有選擇權，一步步走出舊有思維的牢籠。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s08.webp"
+  },
+  {
+    "id": 58,
+    "numeral": "9",
+    "symbol": "⚔",
+    "name_zh": "寶劍九",
+    "name_en": "Nine of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "焦慮",
+      "失眠",
+      "擔憂",
+      "放大恐懼"
+    ],
+    "upright": "深夜裡反覆盤旋的擔憂多半比現實更可怕，試著寫下煩惱或向信任的人傾訴。",
+    "reversed": "最難熬的焦慮即將見底，現實並沒有你想的那麼糟，曙光就在不遠處。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s09.webp"
+  },
+  {
+    "id": 59,
+    "numeral": "10",
+    "symbol": "⚔",
+    "name_zh": "寶劍十",
+    "name_en": "Ten of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "結束",
+      "低谷",
+      "放下",
+      "黎明"
+    ],
+    "upright": "雖然看似走到了最耗竭的終點，但好消息是不會更糟了，新的黎明已經升起。",
+    "reversed": "你正在從低谷慢慢起身，願意告別舊傷痛，迎接全新的開始。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s10.webp"
+  },
+  {
+    "id": 60,
+    "numeral": "11",
+    "symbol": "⚔",
+    "name_zh": "寶劍侍者",
+    "name_en": "Page of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "敏銳",
+      "求知",
+      "消息",
+      "觀察"
+    ],
+    "upright": "思緒靈敏、好奇心旺盛的階段，適合多蒐集資訊並用清晰的語言表達想法。",
+    "reversed": "小心言詞過於尖銳、輕信傳言或停留在紙上談兵，多求證再行動。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s11.webp"
+  },
+  {
+    "id": 61,
+    "numeral": "12",
+    "symbol": "⚔",
+    "name_zh": "寶劍騎士",
+    "name_en": "Knight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "果決",
+      "迅速",
+      "直言",
+      "推進"
+    ],
+    "upright": "思路清晰且行動俐落，適合快速解決拖延已久的問題與正面溝通。",
+    "reversed": "留意說話太衝或缺乏思考就往前衝，多停三秒能避免不必要的誤會。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s12.webp"
+  },
+  {
+    "id": 62,
+    "numeral": "13",
+    "symbol": "⚔",
+    "name_zh": "寶劍皇后",
+    "name_en": "Queen of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "理性",
+      "獨立",
+      "界線",
+      "洞察"
+    ],
+    "upright": "頭腦清醒、界線分明，能一眼看穿問題核心並用簡潔誠實的方式處理。",
+    "reversed": "過度防備或語言太冷可能讓人產生距離感，在理性之外保留一點溫度。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s13.webp"
+  },
+  {
+    "id": 63,
+    "numeral": "14",
+    "symbol": "⚔",
+    "name_zh": "寶劍國王",
+    "name_en": "King of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "suit_zh": "寶劍",
+    "element": "風",
+    "keywords": [
+      "判斷",
+      "公正",
+      "權威",
+      "邏輯"
+    ],
+    "upright": "適合以客觀分析與公平原則做重大決定，保持冷靜就是你最大的優勢。",
+    "reversed": "當心太過批判、固執或缺乏彈性，讓邏輯與同理心同時在場。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s14.webp"
+  },
+  {
+    "id": 64,
+    "numeral": "1",
+    "symbol": "◈",
+    "name_zh": "錢幣王牌",
+    "name_en": "Ace of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "新機會",
+      "豐盛",
+      "務實",
+      "基礎"
+    ],
+    "upright": "一個務實而穩固的新機會正遞到你眼前，可能關乎工作、財務或長期計畫。",
+    "reversed": "好機會可能因為猶豫或規劃不足而溜走，先打好基礎並確認細節。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p01.webp"
+  },
+  {
+    "id": 65,
+    "numeral": "2",
+    "symbol": "◈",
+    "name_zh": "錢幣二",
+    "name_en": "Two of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "平衡",
+      "調度",
+      "彈性",
+      "多工"
+    ],
+    "upright": "你正同時處理好幾件重要的事，保持彈性與節奏感就能優雅取得平衡。",
+    "reversed": "行程或資源略顯吃緊，別再硬撐全部自己扛，先做最關鍵的兩件事。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p02.webp"
+  },
+  {
+    "id": 66,
+    "numeral": "3",
+    "symbol": "◈",
+    "name_zh": "錢幣三",
+    "name_en": "Three of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "合作",
+      "專業",
+      "累積",
+      "認可"
+    ],
+    "upright": "團隊合作與專業打磨正帶來紮實進展，每個人的貢獻都能讓成果更亮眼。",
+    "reversed": "溝通或分工可能不夠順暢，先對齊目標與期待再繼續往下做。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p03.webp"
+  },
+  {
+    "id": 67,
+    "numeral": "4",
+    "symbol": "◈",
+    "name_zh": "錢幣四",
+    "name_en": "Four of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "守成",
+      "安全感",
+      "保守",
+      "儲蓄"
+    ],
+    "upright": "穩健理財與守住資源能帶來安心感，但別因為太怕失去而讓能量卡住。",
+    "reversed": "過度緊繃或執著正在消退，適度分享與流動反而能創造更大的豐盛。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p04.webp"
+  },
+  {
+    "id": 68,
+    "numeral": "5",
+    "symbol": "◈",
+    "name_zh": "錢幣五",
+    "name_en": "Five of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "匱乏感",
+      "考驗",
+      "支援",
+      "低潮"
+    ],
+    "upright": "暫時感到資源吃緊或孤單，其實轉身就能看見願意伸出援手的支持。",
+    "reversed": "最困難的時期正在過去，狀況逐步回穩，別忘了對自己好一點。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p05.webp"
+  },
+  {
+    "id": 69,
+    "numeral": "6",
+    "symbol": "◈",
+    "name_zh": "錢幣六",
+    "name_en": "Six of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "分享",
+      "平衡",
+      "貴人",
+      "回饋"
+    ],
+    "upright": "代表善意的流動與公平回饋，適時給予或大方接受幫助都會帶來好循環。",
+    "reversed": "留意付出與回報是否失衡，確認自己的好意沒有被視為理所當然。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p06.webp"
+  },
+  {
+    "id": 70,
+    "numeral": "7",
+    "symbol": "◈",
+    "name_zh": "錢幣七",
+    "name_en": "Seven of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "等待",
+      "評估",
+      "耕耘",
+      "耐心"
+    ],
+    "upright": "種子已經種下，現在是停下來檢視進度、耐心等待收成並微調策略的時刻。",
+    "reversed": "可能對進度感到焦躁或質疑回報，先重新確認努力的方向是否正確。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p07.webp"
+  },
+  {
+    "id": 71,
+    "numeral": "8",
+    "symbol": "◈",
+    "name_zh": "錢幣八",
+    "name_en": "Eight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "專注",
+      "精進",
+      "工匠精神",
+      "紀律"
+    ],
+    "upright": "踏實的練習與持續精進正悄悄累積實力，你的用心很快會化成亮眼作品。",
+    "reversed": "留意陷入重複勞累卻缺乏方向，或太求完美而拖慢完成速度。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p08.webp"
+  },
+  {
+    "id": 72,
+    "numeral": "9",
+    "symbol": "◈",
+    "name_zh": "錢幣九",
+    "name_en": "Nine of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "獨立",
+      "享受",
+      "自信",
+      "豐收"
+    ],
+    "upright": "你憑藉自己的努力打造出優雅又自在的生活品質，值得好好犒賞自己。",
+    "reversed": "即使外在成果不錯，仍別忽略真正的內心滿足，避免過度消費或孤立。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p09.webp"
+  },
+  {
+    "id": 73,
+    "numeral": "10",
+    "symbol": "◈",
+    "name_zh": "錢幣十",
+    "name_en": "Ten of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "傳承",
+      "穩定",
+      "長久",
+      "豐盛"
+    ],
+    "upright": "象徵長遠的安定與共享的成果，無論財務、事業或家庭都朝向穩固發展。",
+    "reversed": "短期可能出現財務或家庭觀念上的摩擦，用透明務實的對話慢慢磨合。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p10.webp"
+  },
+  {
+    "id": 74,
+    "numeral": "11",
+    "symbol": "◈",
+    "name_zh": "錢幣侍者",
+    "name_en": "Page of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "學習",
+      "務實",
+      "新計畫",
+      "踏實"
+    ],
+    "upright": "對新技能或新計畫充滿專注與好奇，踏實打好基本功將會很有收穫。",
+    "reversed": "想法很好但缺乏具體執行或容易分心，把大目標拆成每天的小步驟。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p11.webp"
+  },
+  {
+    "id": 75,
+    "numeral": "12",
+    "symbol": "◈",
+    "name_zh": "錢幣騎士",
+    "name_en": "Knight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "穩定",
+      "可靠",
+      "耐心",
+      "執行"
+    ],
+    "upright": "雖然速度不是最快，但每一步都非常紮實可靠，堅持下去必能達成目標。",
+    "reversed": "小心太過保守拖延，或陷入一成不變的慣性而錯過調整的時機。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p12.webp"
+  },
+  {
+    "id": 76,
+    "numeral": "13",
+    "symbol": "◈",
+    "name_zh": "錢幣皇后",
+    "name_en": "Queen of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "務實",
+      "豐盛",
+      "照顧",
+      "踏實"
+    ],
+    "upright": "溫暖而能幹的能量，懂得把資源、時間與身心都照顧得井井有條。",
+    "reversed": "過度照顧別人或工作可能讓你疏忽自己，找回生活與休息的平衡。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p13.webp"
+  },
+  {
+    "id": 77,
+    "numeral": "14",
+    "symbol": "◈",
+    "name_zh": "錢幣國王",
+    "name_en": "King of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "suit_zh": "錢幣",
+    "element": "土",
+    "keywords": [
+      "穩健",
+      "富足",
+      "經營",
+      "信任"
+    ],
+    "upright": "具備成熟的資源管理能力與長期眼光，適合做穩健的投資與規劃。",
+    "reversed": "留意是否過於保守固執或只用金錢衡量價值，保留一些彈性與溫度。",
+    "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p14.webp"
   }
 ]

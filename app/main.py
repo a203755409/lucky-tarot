@@ -19,7 +19,7 @@ settings = get_settings()
 
 app = FastAPI(
     title=settings.app_name,
-    description="繁體中文塔羅占卜 API — 支援單張每日運勢、三張時間之流、AI 個人化解牌與雲端 Postgres 紀錄。",
+    description="繁體中文 78 張偉特塔羅占卜 API — 支援單張每日運勢、三張時間之流、經典偉特牌面、AI 個人化解牌與雲端 Postgres 紀錄。",
     version="1.0.0",
 )
 

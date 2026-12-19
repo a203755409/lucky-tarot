@@ -16,8 +16,8 @@ logger = logging.getLogger(__name__)
 def _build_prompt(question: str, spread_type: str, cards: list[dict[str, Any]]) -> str:
     spread_label = SPREAD_LABELS.get(spread_type, spread_type)
     lines = [
-        "你是一位溫柔、富有洞察力且理性務實的繁體中文塔羅占卜師。",
-        "請根據提問者的問題與抽出的塔羅牌，提供有溫度、具體且具啟發性的解讀。",
+        "你是一位溫柔、富有洞察力且理性務實的繁體中文偉特塔羅（Rider-Waite）占卜師。",
+        "請根據提問者的問題與抽出的 78 張偉特塔羅牌，提供有溫度、具體且具啟發性的解讀。",
         "輸出規則：",
         "1. 使用繁體中文，語氣溫暖、清楚，避免恐怖或宿命論說法。",
         "2. 使用純文字段落（不要用 Markdown 粗體星號 **）。",
