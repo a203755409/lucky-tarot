@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}歷史占卜紀錄｜{{ app_name }}{% endblock %}
+
+{% block content %}
+<section class="hero compact">
+  <p class="eyebrow">ARCHIVE</p>
+  <h1>歷史占卜紀錄</h1>
+  <p class="hero-sub">每一次提問，都是與內在自我對話的印記。</p>
+</section>
+
+{% if not db_enabled %}
+  <section class="oracle-panel empty-state">
+    <p class="empty-icon">☾</p>
+    <h2>尚未連接雲端資料庫</h2>
+    <p>請在專案根目錄的 <code>.env</code> 或 Vercel Environment Variables 填入 <strong>Supabase / Neon Postgres</strong> 的 <code>DATABASE_URL</code>，並執行 <code>schema.sql</code> 建表，即可永久保存占卜紀錄。</p>
+    <a class="gold-btn inline-btn" href="/">回到抽牌頁面</a>
+  </section>
+{% elif not readings %}
+  <section class="oracle-panel empty-state">
+    <p class="empty-icon">✦</p>
+    <h2>目前還沒有占卜紀錄</h2>
+    <p>完成第一次抽牌後，你的問題、牌陣與解讀就會自動收藏在這裡。</p>
+    <a class="gold-btn inline-btn" href="/">立即抽牌</a>
+  </section>
+{% else %}
+  <section class="history-list">
+    {% for item in readings %}
+      <article class="history-card">
+        <div class="history-top">
+          <span class="eyebrow">{{ spread_labels.get(item.spread_type, item.spread_type) }}</span>
+          <span class="history-date">{{ item.created_at[:16].replace("T", " ") }}</span>
+        </div>
+        <h3>「{{ item.question }}」</h3>
+        <div class="history-chips">
+          {% for card in item.cards %}
+            <span class="chip">
+              {{ card.position }}：{{ card.name_zh }}（{{ card.orientation_zh }}）
+            </span>
+          {% endfor %}
+          <span class="chip chip-gold">來源：{{ item.ai_provider }}</span>
+        </div>
+        <p class="history-interpretation">{{ item.interpretation }}</p>
+      </article>
+    {% endfor %}
+  </section>
+{% endif %}
+{% endblock %}

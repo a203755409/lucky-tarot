@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}{{ app_name }}{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-sigil">✦</span>
+      <span>星語塔羅</span>
+      <small>Starlight Tarot</small>
+    </a>
+    <nav class="nav-links">
+      <a href="/" class="nav-link">抽牌占卜</a>
+      <a href="/history" class="nav-link">歷史紀錄</a>
+      <a href="/docs" target="_blank" rel="noopener" class="nav-link nav-link-gold">API 文件</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <p>✦ 星語塔羅・以靜心與覺察映照內在指引 ✦</p>
+  </footer>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>
