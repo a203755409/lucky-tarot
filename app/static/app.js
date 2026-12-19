@@ -33,9 +33,8 @@ function escapeHtml(text) {
 function renderReading(data) {
   resultSpread.textContent = data.spread_label;
   resultQuestion.textContent = `「${data.question}」`;
-  resultMeta.textContent = data.saved
-    ? "已自動收藏至雲端 Postgres 歷史紀錄"
-    : "目前為未存檔模式（設定 DATABASE_URL 後可自動保存紀錄）";
+  resultMeta.textContent = "";
+  resultMeta.hidden = true;
 
   providerBadge.textContent = PROVIDER_LABELS[data.ai_provider] || data.ai_provider;
   interpretationText.textContent = data.interpretation;
